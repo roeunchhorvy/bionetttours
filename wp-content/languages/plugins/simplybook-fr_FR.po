@@ -1,0 +1,1846 @@
+# Translation of Plugins - SimplyBook.me &#8211; Booking and reservations calendar - Stable (latest release) in French (France)
+# This file is distributed under the same license as the Plugins - SimplyBook.me &#8211; Booking and reservations calendar - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-12-17 12:43:43+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: fr\n"
+"Project-Id-Version: Plugins - SimplyBook.me &#8211; Booking and reservations calendar - Stable (latest release)\n"
+
+#: app/Http/Endpoints/SettingEndpoints.php:56
+msgid "No data to save"
+msgstr "Pas de données à sauvegarder"
+
+#. translators: 1: discount percentage, 2: promo code
+#: app/Features/TaskManagement/Tasks/ChristmasPromotionTask.php:40
+msgid "Christmas promotion! Get %1$s Off SimplyBook.me with code %2$s"
+msgstr "Promotion de Noël ! Obtenez %1$s de réduction sur SimplyBook.me avec le code %2$s"
+
+#: app/Features/TaskManagement/Tasks/BlackFridayTask.php:59
+#: app/Features/TaskManagement/Tasks/ChristmasPromotionTask.php:53
+msgid "Claim discount"
+msgstr "Réclamer une remise"
+
+#. translators: 1: discount percentage, 2: promo code
+#: app/Features/TaskManagement/Tasks/BlackFridayTask.php:46
+msgid "Black Friday sale! Get %1$s Off SimplyBook.me with code %2$s"
+msgstr "Vente du vendredi noir ! Obtenez %1$s de réduction sur SimplyBook.me avec le code %2$s"
+
+#: views/admin/complete-onboarding-notice.php:79
+msgid "Remind me later"
+msgstr "Rappelez-moi plus tard"
+
+#: views/admin/complete-onboarding-notice.php:75
+msgid "Complete onboarding"
+msgstr "Intégrer les nouveaux arrivants dans le système de gestion des ressources humaines"
+
+#. translators: %1$s and %2$s are replaced with opening and closing a tag
+#. containing hyperlink
+#: app/Controllers/OnboardingNoticeController.php:54
+msgid "Hi! You have activated the SimplyBook.me plugin, but not yet completed the plugin onboarding. Take a minute to %1$scomplete the onboarding%2$s to immediately start collecting bookings on your site!"
+msgstr "Bonjour ! Vous avez activé le plugin SimplyBook.me, mais vous n'avez pas encore complété l'onboarding du plugin. Prenez une minute pour %1$scomplete the onboarding%2$s pour commencer immédiatement à collecter des réservations sur votre site !"
+
+#: views/admin/trial-notice.php:60
+msgid "Discover plans"
+msgstr "Découvrir les plans"
+
+#: views/admin/trial-notice.php:58
+msgid "Redirecting.."
+msgstr "Redirection ."
+
+#: app/Http/Endpoints/NoticesDismissEndpoint.php:74
+msgid "Notice dismissed successfully."
+msgstr "Avis rejeté avec succès."
+
+#: app/Http/Endpoints/NoticesDismissEndpoint.php:66
+msgid "Failed to dismiss notice."
+msgstr "Absence de rejet de la notification."
+
+#. translators: %d is replaced by the number of days remaining
+#: app/Controllers/TrialExpirationController.php:56
+msgid "Your free SimplyBook.me trial period will expire in %d days. Discover which plans best suit your site to continue gathering bookings!"
+msgstr "Votre période d'essai gratuite de SimplyBook.me expirera dans %d jours. Découvrez les plans qui conviennent le mieux à votre site pour continuer à collecter des réservations !"
+
+#: app/Controllers/TrialExpirationController.php:51
+msgid "Your free SimplyBook.me trial period has expired. Discover which plans best suit your site to continue gathering bookings!"
+msgstr "Votre période d'essai gratuite de SimplyBook.me a expiré. Découvrez les plans qui conviennent le mieux à votre site pour continuer à collecter des réservations !"
+
+#: app/Controllers/BlockController.php:54
+msgid "A widget for Simplybook.me"
+msgstr "Un widget pour Simplybook.me"
+
+#: config/menus.php:40
+msgid "Manage Services"
+msgstr "Gérer les services"
+
+#: config/menus.php:29
+msgid "Manage Service Providers"
+msgstr "Gérer les fournisseurs de services"
+
+#: config/fields/providers.php:10
+msgid "Providers"
+msgstr "Prestataires"
+
+#: app/Support/Widgets/ElementorWidget.php:329
+msgid "Go to the SimplyBook.me dashboard"
+msgstr "Aller sur le tableau de bord de SimplyBook.me"
+
+#: app/Support/Widgets/ElementorWidget.php:327
+msgid "Please log in to SimplyBook.me to use this widget."
+msgstr "Veuillez vous connecter à SimplyBook.me pour utiliser ce widget."
+
+#: app/Support/Widgets/ElementorWidget.php:257
+msgid "Select a category"
+msgstr "Sélectionner une catégorie"
+
+#: app/Support/Widgets/ElementorWidget.php:241
+msgid "Select a location"
+msgstr "Sélectionner un lieu"
+
+#: app/Support/Widgets/ElementorWidget.php:215
+msgid "Select a service provider"
+msgstr "Sélectionner un prestataire de services"
+
+#: app/Support/Widgets/ElementorWidget.php:198
+msgid "Select a service"
+msgstr "Sélectionner un service"
+
+#: app/Support/Widgets/ElementorWidget.php:177
+msgid "Service Category"
+msgstr "Catégorie de service"
+
+#: app/Support/Widgets/ElementorWidget.php:157
+msgid "Location"
+msgstr "Localisation"
+
+#: app/Support/Widgets/ElementorWidget.php:85
+msgid "SimplyBook.me Settings"
+msgstr "Paramètres de SimplyBook.me"
+
+#: app/Http/Entities/ServiceProvider.php:80
+msgid "The email address can only be changed once per day."
+msgstr "L'adresse électronique ne peut être modifiée qu'une fois par jour."
+
+#: app/Http/Entities/ServiceProvider.php:77
+#: app/Http/Entities/ServiceProvider.php:78
+#: app/Http/Entities/ServiceProvider.php:79
+msgid "The email address is invalid. Please verify your input and try again."
+msgstr "L'adresse électronique n'est pas valide. Veuillez vérifier votre saisie et réessayer."
+
+#: app/Http/Entities/ServiceProvider.php:74
+msgid "Phone format invalid. Please enter a valid phone number without using letters."
+msgstr "Le format du téléphone n'est pas valide. Veuillez entrer un numéro de téléphone valide sans lettres."
+
+#: app/Http/Entities/ServiceProvider.php:73
+msgid "Phone format invalid. Please enter a valid phone number with country code (e.g., +31 123 456 789)"
+msgstr "Le format du téléphone n'est pas valide. Veuillez saisir un numéro de téléphone valide avec l'indicatif du pays (par exemple, +31 123 456 789)"
+
+#: app/Http/Entities/Service.php:71
+msgid "Duration invalid. Please enter a valid number between 5 and 1435."
+msgstr "Durée non valide. Veuillez entrer un nombre valide entre 5 et 1435."
+
+#: app/Http/Entities/Service.php:70
+msgid "Duration invalid. Please enter a valid number that is a multiple of your selected timeframe."
+msgstr "Durée non valide. Veuillez saisir un nombre valide qui est un multiple de la durée sélectionnée."
+
+#: app/Http/Entities/AbstractEntity.php:292
+msgid "Field is required."
+msgstr "Le champ est obligatoire."
+
+#: app/Http/Endpoints/LogOutEndpoint.php:52
+msgid "User prevented logout."
+msgstr "L'utilisateur a empêché la déconnexion."
+
+#: app/Http/Endpoints/AbstractCrudEndpoint.php:253
+msgid "An error occurred while saving, please try again."
+msgstr "Une erreur s'est produite lors de l'enregistrement, veuillez réessayer."
+
+#: app/Http/Endpoints/AbstractCrudEndpoint.php:245
+msgid "An unknown error occurred while saving, please try again."
+msgstr "Une erreur inconnue s'est produite lors de l'enregistrement, veuillez réessayer."
+
+#: app/Http/Endpoints/AbstractCrudEndpoint.php:215
+msgid "An unknown error occurred. Please try again later."
+msgstr "Une erreur inconnue s'est produite. Veuillez réessayer plus tard."
+
+#: app/Http/Endpoints/AbstractCrudEndpoint.php:191
+msgid "Something went wrong while deleting."
+msgstr "Un problème s'est produit lors de la suppression."
+
+#: app/Http/Endpoints/AbstractCrudEndpoint.php:149
+msgid "Entity not found!"
+msgstr "Entité non trouvée !"
+
+#: app/Http/Endpoints/AbstractCrudEndpoint.php:105
+#: app/Http/Endpoints/AbstractCrudEndpoint.php:171
+msgid "%s successfully saved!"
+msgstr "%s sauvegardé avec succès !"
+
+#: app/Http/Endpoints/AbstractCrudEndpoint.php:92
+msgid "Could not create entity, no data provided."
+msgstr "Impossible de créer une entité, aucune donnée n'a été fournie."
+
+#: app/Http/Endpoints/AbstractCrudEndpoint.php:69
+#: app/Http/Endpoints/AbstractCrudEndpoint.php:131
+msgid "Method not allowed"
+msgstr "Méthode non autorisée"
+
+#: app/Http/ApiClient.php:1350
+msgid "Authentication failed, please verify your credentials."
+msgstr "L'authentification a échoué, veuillez vérifier vos informations d'identification."
+
+#: app/Http/ApiClient.php:1347
+msgid "Could not find a company associated with that company login."
+msgstr "Il n'a pas été possible de trouver une entreprise associée à ce login."
+
+#: app/Http/ApiClient.php:1344
+msgid "Too many login attempts. Verify your credentials and try again in a few minutes."
+msgstr "Trop de tentatives de connexion. Vérifiez vos informations d'identification et réessayez dans quelques minutes."
+
+#: app/Http/ApiClient.php:1340
+msgid "Incorrect 2FA authentication code, please try again."
+msgstr "Code d'authentification 2FA incorrect, veuillez réessayer."
+
+#: app/Http/ApiClient.php:1338
+msgid "Invalid login or password, please try again."
+msgstr "Identifiant ou mot de passe invalide, veuillez réessayer."
+
+#: app/Http/ApiClient.php:1331
+msgid "No error received from remote."
+msgstr "Aucune erreur n'a été reçue de la part de la société distante."
+
+#: app/Features/Onboarding/OnboardingController.php:339
+msgid "Unknown 2FA error occurred, please verify your credentials."
+msgstr "Une erreur inconnue de 2FA s'est produite, veuillez vérifier vos informations d'identification."
+
+#. translators: %1$s and %2$s are replaced with opening and closing tags to
+#. bold the text
+#: app/Controllers/AdminController.php:72
+msgid "The %1$sSimplyBook.me%2$s plugin relies on the %1$sWordPress REST API%2$s to register new accounts. However, the REST API is currently inaccessible to logged-out users. Please ensure that the REST API is enabled and publicly accessible."
+msgstr "Le plugin %1$sSimplyBook.me%2$s s'appuie sur l'API REST %1$sWordPress%2$s pour enregistrer de nouveaux comptes. Cependant, l'API REST est actuellement inaccessible aux utilisateurs déconnectés. Veuillez vous assurer que l'API REST est activée et accessible au public."
+
+#: app/Features/Onboarding/OnboardingController.php:409
+msgid "Successfully requested SMS code"
+msgstr "Code SMS demandé avec succès"
+
+#: app/Features/Onboarding/OnboardingController.php:344
+msgid "Successfully authenticated user"
+msgstr "Utilisateur authentifié avec succès"
+
+#. Plugin URI of the plugin
+#: simplybook.php
+msgid "https://help.simplybook.me/index.php?title=WordPress_integration"
+msgstr "https://help.simplybook.me/index.php?title=WordPress_integration"
+
+#: app/Http/Entities/Service.php:44 app/Support/Widgets/ElementorWidget.php:121
+#: react/build/79.ecc46173c8f15fa3f6f7.js:1
+msgid "Service"
+msgstr "Service"
+
+#: app/Http/Entities/ServiceProvider.php:47
+#: app/Support/Widgets/ElementorWidget.php:137
+#: react/build/79.ecc46173c8f15fa3f6f7.js:1
+msgid "Service Provider"
+msgstr "Prestataire de services"
+
+#: config/related.php:39
+msgid "Terms & Conditions"
+msgstr "Conditions générales d'utilisation"
+
+#: config/related.php:28
+msgid "Consent Management as it should be"
+msgstr "La gestion du consentement telle qu’elle devrait être"
+
+#: config/related.php:16
+msgid "Lightweight plugin. Heavyweight security features."
+msgstr "Plugin léger. Fonctionnalités de sécurité lourdes."
+
+#: config/menus.php:81 react/build/79.ecc46173c8f15fa3f6f7.js:1
+msgid "Bookings"
+msgstr "Réservations"
+
+#: config/menus.php:76
+msgid "Schedule"
+msgstr "Calendrier"
+
+#: config/menus.php:71 react/build/107.9e5fcfa18f21a6d6a348.js:1
+msgid "Notifications"
+msgstr "Notifications"
+
+#: config/menus.php:55
+msgid "Theme settings"
+msgstr "Paramètres du thème"
+
+#: config/menus.php:50
+msgid "Main settings"
+msgstr "Paramètres principaux"
+
+#: config/menus.php:46
+msgid "Design"
+msgstr "Conception"
+
+#: config/menus.php:18
+msgid "Content"
+msgstr "Contenu"
+
+#: config/menus.php:14
+msgid "Authentication"
+msgstr "Authentification"
+
+#: config/menus.php:9
+msgid "General"
+msgstr "Général"
+
+#: config/fields/services.php:10 config/menus.php:35
+msgid "Services"
+msgstr "Services"
+
+#: config/menus.php:24 react/build/79.ecc46173c8f15fa3f6f7.js:1
+msgid "Service Providers"
+msgstr "Prestataires de services"
+
+#: config/fields/design.php:197
+msgid "Image scale mode"
+msgstr "Mode de mise à l'échelle de l'image"
+
+#: config/fields/design.php:196
+msgid "Display calendar layout sidebar"
+msgstr "Afficher le calendrier dans la barre latérale"
+
+#: config/fields/design.php:195
+msgid "Hide unavailable days on calendar"
+msgstr "Masquer les jours indisponibles dans le calendrier"
+
+#: config/fields/design.php:194
+msgid "Show only available time"
+msgstr "Afficher uniquement le temps disponible"
+
+#: config/fields/design.php:193
+msgid "Base theme color"
+msgstr "Couleur du thème de base"
+
+#: config/fields/design.php:192
+msgid "Display calendar"
+msgstr "Afficher le calendrier"
+
+#: config/fields/design.php:191
+msgid "Single page"
+msgstr "Page unique"
+
+#: config/fields/design.php:190
+msgid "List"
+msgstr "Liste"
+
+#: config/fields/design.php:189
+msgid "Block"
+msgstr "Bloc"
+
+#: config/fields/design.php:188
+msgid "As table"
+msgstr "En tant que tableau"
+
+#: config/fields/design.php:187
+msgid "As slots"
+msgstr "En tant que fentes"
+
+#: config/fields/design.php:185
+msgid "Daily classes"
+msgstr "Cours quotidiens"
+
+#: config/fields/design.php:181
+msgid "Default"
+msgstr "Défaut"
+
+#: config/fields/design.php:174
+msgid "Theme"
+msgstr "Thème"
+
+#: config/fields/design.php:94
+msgid "Useful for in-store tablets, so each customer can make a new appointment without data from earlier ones."
+msgstr "Utile pour les tablettes en magasin, afin que chaque client puisse prendre un nouveau rendez-vous sans disposer des données des précédents."
+
+#: config/fields/design.php:97
+msgid "Clear the session of each widget initialization"
+msgstr "Effacer la session de chaque initialisation de widget"
+
+#: config/fields/design.php:82
+msgid "This adds a button to enable accessibility mode, which increases contrast for visitors with a visual disability."
+msgstr "Il ajoute un bouton permettant d'activer le mode accessibilité, qui augmente le contraste pour les visiteurs souffrant d'un handicap visuel."
+
+#: config/fields/design.php:80
+msgid "Allow switch to ADA"
+msgstr "Permettre le passage à l'ADA"
+
+#. translators: %s - IS or IS NOT
+#: config/fields/design.php:67
+msgid "When selected, writing starts from the right of the page and continues to the left, proceeding from top to bottom for new lines. Your website %s set to RTL."
+msgstr "Lorsque cette option est sélectionnée, l'écriture commence à droite de la page et se poursuit vers la gauche, en procédant de haut en bas pour les nouvelles lignes. Votre site web %s est configuré en RTL."
+
+#: config/fields/design.php:63
+msgid "RTL"
+msgstr "RTL"
+
+#: config/fields/design.php:54
+msgid "Top Calendar"
+msgstr "Calendrier supérieur"
+
+#: config/fields/design.php:53
+msgid "Inline Datepicker"
+msgstr "Datepicker en ligne"
+
+#: config/fields/design.php:50
+msgid "Datepicker type"
+msgstr "Type de datepicker"
+
+#: config/fields/design.php:41
+msgid "Calendar layout"
+msgstr "Disposition du calendrier"
+
+#: config/fields/design.php:39 config/fields/design.php:184
+msgid "Weekly classes"
+msgstr "Cours hebdomadaires"
+
+#: config/fields/design.php:38 config/fields/design.php:179
+msgid "Flexible Provider"
+msgstr "Fournisseur flexible"
+
+#: config/fields/design.php:37 config/fields/design.php:186
+msgid "Modern Provider"
+msgstr "Fournisseur moderne"
+
+#: config/fields/design.php:36 config/fields/design.php:183
+msgid "Slots weekly"
+msgstr "Machines à sous hebdomadaires"
+
+#: config/fields/design.php:35 config/fields/design.php:178
+msgid "Flexible weekly"
+msgstr "Semaine flexible"
+
+#: config/fields/design.php:34 config/fields/design.php:180
+msgid "Modern"
+msgstr "Moderne"
+
+#: config/fields/design.php:33 config/fields/design.php:182
+msgid "Flexible"
+msgstr "Flexible"
+
+#: config/fields/content.php:13
+msgid "Calendar shortcode"
+msgstr "Code court pour le calendrier"
+
+#: config/fields/authentication.php:11
+msgid "Currently logged in as"
+msgstr "Actuellement connecté en tant que"
+
+#: config/countries.php:250
+msgid "Zimbabwe"
+msgstr "Zimbabwe"
+
+#: config/countries.php:249
+msgid "Zambia"
+msgstr "Zambie"
+
+#: config/countries.php:248
+msgid "Yemen"
+msgstr "Yémen"
+
+#: config/countries.php:247
+msgid "Western Sahara"
+msgstr "Sahara occidental"
+
+#: config/countries.php:246
+msgid "Wallis And Futuna"
+msgstr "Wallis et Futuna"
+
+#: config/countries.php:245
+msgid "Virgin Islands, U.S."
+msgstr "Îles Vierges, États-Unis"
+
+#: config/countries.php:244
+msgid "Virgin Islands, British"
+msgstr "Îles Vierges britanniques"
+
+#: config/countries.php:243
+msgid "Viet Nam"
+msgstr "Viet Nam"
+
+#: config/countries.php:242
+msgid "Venezuela"
+msgstr "Venezuela"
+
+#: config/countries.php:241
+msgid "Vanuatu"
+msgstr "Vanuatu"
+
+#: config/countries.php:240
+msgid "Uzbekistan"
+msgstr "Ouzbékistan"
+
+#: config/countries.php:239
+msgid "Uruguay"
+msgstr "Uruguay"
+
+#: config/countries.php:238
+msgid "United States Outlying Islands"
+msgstr "Îles périphériques des États-Unis"
+
+#: config/countries.php:237
+msgid "United States"
+msgstr "États-Unis"
+
+#: config/countries.php:236
+msgid "United Kingdom"
+msgstr "Royaume-Uni"
+
+#: config/countries.php:235
+msgid "United Arab Emirates"
+msgstr "Émirats arabes unis"
+
+#: config/countries.php:234
+msgid "Ukraine"
+msgstr "Ukraine"
+
+#: config/countries.php:233
+msgid "Uganda"
+msgstr "Ouganda"
+
+#: config/countries.php:232
+msgid "Tuvalu"
+msgstr "Tuvalu"
+
+#: config/countries.php:231
+msgid "Turks And Caicos Islands"
+msgstr "Turks et Caicos (Îles)"
+
+#: config/countries.php:230
+msgid "Turkmenistan"
+msgstr "Turkménistan"
+
+#: config/countries.php:229
+msgid "Turkey"
+msgstr "Turquie"
+
+#: config/countries.php:228
+msgid "Tunisia"
+msgstr "Tunisie"
+
+#: config/countries.php:227
+msgid "Trinidad And Tobago"
+msgstr "Trinité-et-Tobago"
+
+#: config/countries.php:226
+msgid "Tonga"
+msgstr "Tonga"
+
+#: config/countries.php:225
+msgid "Tokelau"
+msgstr "Tokelau"
+
+#: config/countries.php:224
+msgid "Togo"
+msgstr "Togo"
+
+#: config/countries.php:223
+msgid "Timor-Leste"
+msgstr "Timor-Leste"
+
+#: config/countries.php:222
+msgid "Thailand"
+msgstr "Thaïlande"
+
+#: config/countries.php:221
+msgid "Tanzania"
+msgstr "Tanzanie"
+
+#: config/countries.php:220
+msgid "Tajikistan"
+msgstr "Tadjikistan"
+
+#: config/countries.php:219
+msgid "Taiwan"
+msgstr "Taïwan"
+
+#: config/countries.php:218
+msgid "Syrian Arab Republic"
+msgstr "République arabe syrienne"
+
+#: config/countries.php:217
+msgid "Switzerland"
+msgstr "Suisse"
+
+#: config/countries.php:216
+msgid "Sweden"
+msgstr "Suède"
+
+#: config/countries.php:215
+msgid "Swaziland"
+msgstr "Swaziland"
+
+#: config/countries.php:214
+msgid "Svalbard And Jan Mayen"
+msgstr "Svalbard et Jan Mayen"
+
+#: config/countries.php:213
+msgid "Suriname"
+msgstr "Suriname"
+
+#: config/countries.php:212
+msgid "Sudan"
+msgstr "Soudan"
+
+#: config/countries.php:211
+msgid "Sri Lanka"
+msgstr "Sri Lanka"
+
+#: config/countries.php:210
+msgid "Spain"
+msgstr "Espagne"
+
+#: config/countries.php:209
+msgid "South Georgia And Sandwich Isl."
+msgstr "Géorgie du Sud et îles Sandwich"
+
+#: config/countries.php:208
+msgid "South Africa"
+msgstr "Afrique du Sud"
+
+#: config/countries.php:207
+msgid "Somalia"
+msgstr "Somalie"
+
+#: config/countries.php:206
+msgid "Solomon Islands"
+msgstr "Îles Salomon"
+
+#: config/countries.php:205
+msgid "Slovenia"
+msgstr "Slovénie"
+
+#: config/countries.php:204
+msgid "Slovakia"
+msgstr "Slovaquie"
+
+#: config/countries.php:203
+msgid "Singapore"
+msgstr "Singapour"
+
+#: config/countries.php:202
+msgid "Sierra Leone"
+msgstr "Sierra Leone"
+
+#: config/countries.php:201
+msgid "Seychelles"
+msgstr "Seychelles"
+
+#: config/countries.php:200
+msgid "Serbia"
+msgstr "Serbie"
+
+#: config/countries.php:199
+msgid "Senegal"
+msgstr "Sénégal"
+
+#: config/countries.php:198
+msgid "Saudi Arabia"
+msgstr "Arabie Saoudite"
+
+#: config/countries.php:197
+msgid "Sao Tome And Principe"
+msgstr "Sao Tomé-et-Principe"
+
+#: config/countries.php:196
+msgid "San Marino"
+msgstr "Saint-Marin"
+
+#: config/countries.php:195
+msgid "Samoa"
+msgstr "Samoa"
+
+#: config/countries.php:194
+msgid "Saint Vincent And Grenadines"
+msgstr "Saint-Vincent-et-les-Grenadines"
+
+#: config/countries.php:193
+msgid "Saint Pierre And Miquelon"
+msgstr "Saint Pierre et Miquelon"
+
+#: config/countries.php:192
+msgid "Saint Martin"
+msgstr "Saint Martin"
+
+#: config/countries.php:191
+msgid "Saint Lucia"
+msgstr "Sainte-Lucie"
+
+#: config/countries.php:190
+msgid "Saint Kitts And Nevis"
+msgstr "Saint-Kitts-et-Nevis"
+
+#: config/countries.php:189
+msgid "Saint Helena"
+msgstr "Sainte-Hélène"
+
+#: config/countries.php:188
+msgid "Saint Barthelemy"
+msgstr "Saint-Barthélemy"
+
+#: config/countries.php:187
+msgid "Rwanda"
+msgstr "Rwanda"
+
+#: config/countries.php:186
+msgid "Russian Federation"
+msgstr "Fédération de Russie"
+
+#: config/countries.php:185
+msgid "Romania"
+msgstr "Roumanie"
+
+#: config/countries.php:184
+msgid "Reunion"
+msgstr "Réunion"
+
+#: config/countries.php:183
+msgid "Qatar"
+msgstr "Qatar"
+
+#: config/countries.php:182
+msgid "Puerto Rico"
+msgstr "Porto Rico"
+
+#: config/countries.php:181
+msgid "Portugal"
+msgstr "Portugal"
+
+#: config/countries.php:180
+msgid "Poland"
+msgstr "Pologne"
+
+#: config/countries.php:179
+msgid "Pitcairn"
+msgstr "Pitcairn"
+
+#: config/countries.php:178
+msgid "Philippines"
+msgstr "Philippines"
+
+#: config/countries.php:177
+msgid "Peru"
+msgstr "Pérou"
+
+#: config/countries.php:176
+msgid "Paraguay"
+msgstr "Paraguay"
+
+#: config/countries.php:175
+msgid "Papua New Guinea"
+msgstr "Papouasie-Nouvelle-Guinée"
+
+#: config/countries.php:174
+msgid "Panama"
+msgstr "Panama"
+
+#: config/countries.php:173
+msgid "Palestinian Territory, Occupied"
+msgstr "Territoire palestinien occupé"
+
+#: config/countries.php:172
+msgid "Palau"
+msgstr "Palau"
+
+#: config/countries.php:171
+msgid "Pakistan"
+msgstr "Pakistan"
+
+#: config/countries.php:170
+msgid "Oman"
+msgstr "Oman"
+
+#: config/countries.php:169
+msgid "Norway"
+msgstr "Norvège"
+
+#: config/countries.php:168
+msgid "Northern Mariana Islands"
+msgstr "Mariannes du Nord (Îles)"
+
+#: config/countries.php:167
+msgid "Norfolk Island"
+msgstr "Île Norfolk"
+
+#: config/countries.php:166
+msgid "Niue"
+msgstr "Niue"
+
+#: config/countries.php:165
+msgid "Nigeria"
+msgstr "Nigéria"
+
+#: config/countries.php:164
+msgid "Niger"
+msgstr "Niger"
+
+#: config/countries.php:163
+msgid "Nicaragua"
+msgstr "Nicaragua"
+
+#: config/countries.php:162
+msgid "New Zealand"
+msgstr "Nouvelle-Zélande"
+
+#: config/countries.php:161
+msgid "New Caledonia"
+msgstr "Nouvelle-Calédonie"
+
+#: config/countries.php:160
+msgid "Netherlands Antilles"
+msgstr "Antilles néerlandaises"
+
+#: config/countries.php:159
+msgid "Netherlands"
+msgstr "Pays-Bas"
+
+#: config/countries.php:158
+msgid "Nepal"
+msgstr "Népal"
+
+#: config/countries.php:157
+msgid "Nauru"
+msgstr "Nauru"
+
+#: config/countries.php:156
+msgid "Namibia"
+msgstr "Namibie"
+
+#: config/countries.php:155
+msgid "Myanmar"
+msgstr "Myanmar"
+
+#: config/countries.php:154
+msgid "Mozambique"
+msgstr "Mozambique"
+
+#: config/countries.php:153
+msgid "Morocco"
+msgstr "Maroc"
+
+#: config/countries.php:152
+msgid "Montserrat"
+msgstr "Montserrat"
+
+#: config/countries.php:151
+msgid "Montenegro"
+msgstr "Monténégro"
+
+#: config/countries.php:150
+msgid "Mongolia"
+msgstr "Mongolie"
+
+#: config/countries.php:149
+msgid "Monaco"
+msgstr "Monaco"
+
+#: config/countries.php:148
+msgid "Moldova"
+msgstr "Moldavie"
+
+#: config/countries.php:147
+msgid "Micronesia, Federated States Of"
+msgstr "Micronésie, États fédérés de"
+
+#: config/countries.php:146
+msgid "Mexico"
+msgstr "Mexique"
+
+#: config/countries.php:145
+msgid "Mayotte"
+msgstr "Mayotte"
+
+#: config/countries.php:144
+msgid "Mauritius"
+msgstr "Maurice"
+
+#: config/countries.php:143
+msgid "Mauritania"
+msgstr "Mauritanie"
+
+#: config/countries.php:142
+msgid "Martinique"
+msgstr "Martinique"
+
+#: config/countries.php:141
+msgid "Marshall Islands"
+msgstr "Îles Marshall"
+
+#: config/countries.php:140
+msgid "Malta"
+msgstr "Malte"
+
+#: config/countries.php:139
+msgid "Mali"
+msgstr "Mali"
+
+#: config/countries.php:138
+msgid "Maldives"
+msgstr "Maldives"
+
+#: config/countries.php:137
+msgid "Malaysia"
+msgstr "Malaisie"
+
+#: config/countries.php:136
+msgid "Malawi"
+msgstr "Malawi"
+
+#: config/countries.php:135
+msgid "Madagascar"
+msgstr "Madagascar"
+
+#: config/countries.php:134
+msgid "North Macedonia"
+msgstr "Macédoine du Nord"
+
+#: config/countries.php:133
+msgid "Macao"
+msgstr "Macao"
+
+#: config/countries.php:132
+msgid "Luxembourg"
+msgstr "Luxembourg"
+
+#: config/countries.php:131
+msgid "Lithuania"
+msgstr "Lituanie"
+
+#: config/countries.php:130
+msgid "Liechtenstein"
+msgstr "Liechtenstein"
+
+#: config/countries.php:129
+msgid "Libyan Arab Jamahiriya"
+msgstr "Jamahiriya arabe libyenne"
+
+#: config/countries.php:128
+msgid "Liberia"
+msgstr "Libéria"
+
+#: config/countries.php:127
+msgid "Lesotho"
+msgstr "Lesotho"
+
+#: config/countries.php:126
+msgid "Lebanon"
+msgstr "Liban"
+
+#: config/countries.php:125
+msgid "Latvia"
+msgstr "Lettonie"
+
+#: config/countries.php:124
+msgid "Lao People's Democratic Republic"
+msgstr "République démocratique populaire lao"
+
+#: config/countries.php:123
+msgid "Kyrgyzstan"
+msgstr "Kirghizistan"
+
+#: config/countries.php:122
+msgid "Kuwait"
+msgstr "Koweït"
+
+#: config/countries.php:121
+msgid "Korea"
+msgstr "Corée"
+
+#: config/countries.php:120
+msgid "Kiribati"
+msgstr "Kiribati"
+
+#: config/countries.php:119
+msgid "Kenya"
+msgstr "Kenya"
+
+#: config/countries.php:118
+msgid "Kazakhstan"
+msgstr "Kazakhstan"
+
+#: config/countries.php:117
+msgid "Jordan"
+msgstr "Jordanie"
+
+#: config/countries.php:116
+msgid "Jersey"
+msgstr "Jersey"
+
+#: config/countries.php:115
+msgid "Japan"
+msgstr "Japon"
+
+#: config/countries.php:114
+msgid "Jamaica"
+msgstr "Jamaïque"
+
+#: config/countries.php:113
+msgid "Italy"
+msgstr "Italie"
+
+#: config/countries.php:112
+msgid "Israel"
+msgstr "Israël"
+
+#: config/countries.php:111
+msgid "Isle Of Man"
+msgstr "Île de Man"
+
+#: config/countries.php:110
+msgid "Ireland"
+msgstr "Irlande"
+
+#: config/countries.php:109
+msgid "Iraq"
+msgstr "L'Irak"
+
+#: config/countries.php:108
+msgid "Iran, Islamic Republic Of"
+msgstr "Iran, République islamique d"
+
+#: config/countries.php:107
+msgid "Indonesia"
+msgstr "Indonésie"
+
+#: config/countries.php:106
+msgid "India"
+msgstr "Inde"
+
+#: config/countries.php:105
+msgid "Iceland"
+msgstr "Islande"
+
+#: config/countries.php:104
+msgid "Hungary"
+msgstr "Hongrie"
+
+#: config/countries.php:103
+msgid "Hong Kong"
+msgstr "Hong Kong"
+
+#: config/countries.php:102
+msgid "Honduras"
+msgstr "Honduras"
+
+#: config/countries.php:101
+msgid "Holy See (Vatican City State)"
+msgstr "Saint-Siège (État de la Cité du Vatican)"
+
+#: config/countries.php:100
+msgid "Heard Island & Mcdonald Islands"
+msgstr "Île Heard et îles Mcdonald"
+
+#: config/countries.php:99
+msgid "Haiti"
+msgstr "Haïti"
+
+#: config/countries.php:98
+msgid "Guyana"
+msgstr "Guyane"
+
+#: config/countries.php:97
+msgid "Guinea-Bissau"
+msgstr "Guinée-Bissau"
+
+#: config/countries.php:96
+msgid "Guinea"
+msgstr "Guinée"
+
+#: config/countries.php:95
+msgid "Guernsey"
+msgstr "Guernesey"
+
+#: config/countries.php:94
+msgid "Guatemala"
+msgstr "Guatemala"
+
+#: config/countries.php:93
+msgid "Guam"
+msgstr "Guam"
+
+#: config/countries.php:92
+msgid "Guadeloupe"
+msgstr "Guadeloupe"
+
+#: config/countries.php:91
+msgid "Grenada"
+msgstr "Grenade"
+
+#: config/countries.php:90
+msgid "Greenland"
+msgstr "Groenland"
+
+#: config/countries.php:89
+msgid "Greece"
+msgstr "Grèce"
+
+#: config/countries.php:88
+msgid "Gibraltar"
+msgstr "Gibraltar"
+
+#: config/countries.php:87
+msgid "Ghana"
+msgstr "Ghana"
+
+#: config/countries.php:86
+msgid "Germany"
+msgstr "Allemagne"
+
+#: config/countries.php:85
+msgid "Georgia"
+msgstr "Géorgie"
+
+#: config/countries.php:84
+msgid "Gambia"
+msgstr "Gambie"
+
+#: config/countries.php:83
+msgid "Gabon"
+msgstr "Gabon"
+
+#: config/countries.php:82
+msgid "French Southern Territories"
+msgstr "Terres australes françaises"
+
+#: config/countries.php:81
+msgid "French Polynesia"
+msgstr "Polynésie française"
+
+#: config/countries.php:80
+msgid "French Guiana"
+msgstr "Guyane française"
+
+#: config/countries.php:79
+msgid "France"
+msgstr "France"
+
+#: config/countries.php:78
+msgid "Finland"
+msgstr "Finlande"
+
+#: config/countries.php:77
+msgid "Fiji"
+msgstr "Fidji"
+
+#: config/countries.php:76
+msgid "Faroe Islands"
+msgstr "Îles Féroé"
+
+#: config/countries.php:75
+msgid "Falkland Islands (Malvinas)"
+msgstr "Îles Malouines (Malvinas)"
+
+#: config/countries.php:74
+msgid "Ethiopia"
+msgstr "Éthiopie"
+
+#: config/countries.php:73
+msgid "Estonia"
+msgstr "Estonie"
+
+#: config/countries.php:72
+msgid "Eritrea"
+msgstr "Erythrée"
+
+#: config/countries.php:71
+msgid "Equatorial Guinea"
+msgstr "Guinée équatoriale"
+
+#: config/countries.php:70
+msgid "El Salvador"
+msgstr "El Salvador"
+
+#: config/countries.php:69
+msgid "Egypt"
+msgstr "Égypte"
+
+#: config/countries.php:68
+msgid "Ecuador"
+msgstr "Équateur"
+
+#: config/countries.php:67
+msgid "Dominican Republic"
+msgstr "République dominicaine"
+
+#: config/countries.php:66
+msgid "Dominica"
+msgstr "Dominique"
+
+#: config/countries.php:65
+msgid "Djibouti"
+msgstr "Djibouti"
+
+#: config/countries.php:64
+msgid "Denmark"
+msgstr "Danemark"
+
+#: config/countries.php:63
+msgid "Czech Republic"
+msgstr "République tchèque"
+
+#: config/countries.php:62
+msgid "Cyprus"
+msgstr "Chypre"
+
+#: config/countries.php:61
+msgid "Cuba"
+msgstr "Cuba"
+
+#: config/countries.php:60
+msgid "Croatia"
+msgstr "Croatie"
+
+#: config/countries.php:59
+msgid "Cote D'Ivoire"
+msgstr "Côte d'Ivoire"
+
+#: config/countries.php:58
+msgid "Costa Rica"
+msgstr "Costa Rica"
+
+#: config/countries.php:57
+msgid "Cook Islands"
+msgstr "Îles Cook"
+
+#: config/countries.php:56
+msgid "Congo, Democratic Republic"
+msgstr "Congo, République démocratique"
+
+#: config/countries.php:55
+msgid "Congo"
+msgstr "Congo"
+
+#: config/countries.php:54
+msgid "Comoros"
+msgstr "Comores"
+
+#: config/countries.php:53
+msgid "Colombia"
+msgstr "Colombie"
+
+#: config/countries.php:52
+msgid "Cocos (Keeling) Islands"
+msgstr "Îles Cocos (Keeling)"
+
+#: config/countries.php:51
+msgid "Christmas Island"
+msgstr "L'île de Noël"
+
+#: config/countries.php:50
+msgid "China"
+msgstr "Chine"
+
+#: config/countries.php:49
+msgid "Chile"
+msgstr "Chili"
+
+#: config/countries.php:48
+msgid "Chad"
+msgstr "Tchad"
+
+#: config/countries.php:47
+msgid "Central African Republic"
+msgstr "République centrafricaine"
+
+#: config/countries.php:46
+msgid "Cayman Islands"
+msgstr "Îles Caïmans"
+
+#: config/countries.php:45
+msgid "Cape Verde"
+msgstr "Cap Vert"
+
+#: config/countries.php:44
+msgid "Canada"
+msgstr "Canada"
+
+#: config/countries.php:43
+msgid "Cameroon"
+msgstr "Cameroun"
+
+#: config/countries.php:42
+msgid "Cambodia"
+msgstr "Cambodge"
+
+#: config/countries.php:41
+msgid "Burundi"
+msgstr "Burundi"
+
+#: config/countries.php:40
+msgid "Burkina Faso"
+msgstr "Burkina Faso"
+
+#: config/countries.php:39
+msgid "Bulgaria"
+msgstr "Bulgarie"
+
+#: config/countries.php:38
+msgid "Brunei Darussalam"
+msgstr "Brunei Darussalam"
+
+#: config/countries.php:37
+msgid "British Indian Ocean Territory"
+msgstr "Territoire britannique de l'océan Indien"
+
+#: config/countries.php:36
+msgid "Brazil"
+msgstr "Brésil"
+
+#: config/countries.php:35
+msgid "Bouvet Island"
+msgstr "Île Bouvet"
+
+#: config/countries.php:34
+msgid "Botswana"
+msgstr "Botswana"
+
+#: config/countries.php:33
+msgid "Bosnia And Herzegovina"
+msgstr "Bosnie et Herzégovine"
+
+#: config/countries.php:32
+msgid "Bolivia"
+msgstr "Bolivie"
+
+#: config/countries.php:31
+msgid "Bhutan"
+msgstr "Bhoutan"
+
+#: config/countries.php:30
+msgid "Bermuda"
+msgstr "Bermudes"
+
+#: config/countries.php:29
+msgid "Benin"
+msgstr "Bénin"
+
+#: config/countries.php:28
+msgid "Belize"
+msgstr "Belize"
+
+#: config/countries.php:27
+msgid "Belgium"
+msgstr "Belgique"
+
+#: config/countries.php:26
+msgid "Belarus"
+msgstr "Bélarus"
+
+#: config/countries.php:25
+msgid "Barbados"
+msgstr "Barbade"
+
+#: config/countries.php:24
+msgid "Bangladesh"
+msgstr "Bangladesh"
+
+#: config/countries.php:23
+msgid "Bahrain"
+msgstr "Bahreïn"
+
+#: config/countries.php:22
+msgid "Bahamas"
+msgstr "Bahamas"
+
+#: config/countries.php:21
+msgid "Azerbaijan"
+msgstr "Azerbaïdjan"
+
+#: config/countries.php:20
+msgid "Austria"
+msgstr "Autriche"
+
+#: config/countries.php:19
+msgid "Australia"
+msgstr "Australie"
+
+#: config/countries.php:18
+msgid "Aruba"
+msgstr "Aruba"
+
+#: config/countries.php:17
+msgid "Armenia"
+msgstr "Arménie"
+
+#: config/countries.php:16
+msgid "Argentina"
+msgstr "Argentine"
+
+#: config/countries.php:15
+msgid "Antigua And Barbuda"
+msgstr "Antigua et Barbuda"
+
+#: config/countries.php:14
+msgid "Antarctica"
+msgstr "Antarctique"
+
+#: config/countries.php:13
+msgid "Anguilla"
+msgstr "Anguilla"
+
+#: config/countries.php:12
+msgid "Angola"
+msgstr "Angola"
+
+#: config/countries.php:11
+msgid "Andorra"
+msgstr "Andorre"
+
+#: config/countries.php:10
+msgid "American Samoa"
+msgstr "Samoa américaines"
+
+#: config/countries.php:9
+msgid "Algeria"
+msgstr "Algérie"
+
+#: config/countries.php:8
+msgid "Albania"
+msgstr "Albanie"
+
+#: config/countries.php:7
+msgid "Aland Islands"
+msgstr "Aland (Îles)"
+
+#: config/countries.php:6
+msgid "Afghanistan"
+msgstr "Afghanistan"
+
+#: views/admin/complete-onboarding-notice.php:83
+#: views/admin/rest-api-notice.php:52 views/admin/review-notice.php:83
+msgid "Don't show again"
+msgstr "Ne plus montrer"
+
+#: views/admin/review-notice.php:79
+msgid "Maybe later"
+msgstr "Peut-être plus tard"
+
+#: views/admin/review-notice.php:75
+msgid "Leave a review"
+msgstr "Laisser un commentaire"
+
+#: app/Support/Builders/WidgetScriptBuilder.php:278
+msgid "Notice"
+msgstr "Avis"
+
+#. translators: %1$s is the opening HTML tag, %2$s is the closing HTML tag
+#: app/Support/Builders/WidgetScriptBuilder.php:271
+msgid "You can configure the plugin settings to display your customized widget %1$shere%2$s."
+msgstr "Vous pouvez configurer les paramètres du plugin pour afficher votre widget personnalisé %1$sici%2$s."
+
+#: app/Support/Builders/WidgetScriptBuilder.php:266
+msgid "This is a demo SimplyBook.me widget."
+msgstr "Il s'agit d'un widget de démonstration de SimplyBook.me."
+
+#: app/Services/DesignSettingsService.php:184
+msgid "Invalid value for setting"
+msgstr "Valeur invalide pour le réglage :"
+
+#: app/Managers/EndpointManager.php:185
+msgid "Forbidden."
+msgstr "Interdit."
+
+#: app/Http/Endpoints/SettingEndpoints.php:114
+msgid "Error processing settings"
+msgstr "Paramètres de traitement des erreurs"
+
+#: app/Http/Endpoints/PublicThemeListEndpoint.php:67
+msgid "No themes found"
+msgstr "Aucun thème trouvé"
+
+#: app/Http/Endpoints/LogOutEndpoint.php:58
+msgid "Failed to log out user."
+msgstr "Échec de la déconnexion de l'utilisateur."
+
+#: app/Http/Endpoints/LogOutEndpoint.php:56
+msgid "User is logged out and will be redirected to onboarding."
+msgstr "L'utilisateur est déconnecté et sera redirigé vers l'accueil."
+
+#: app/Http/Endpoints/BlockEndpoints.php:121
+#: app/Support/Widgets/ElementorWidget.php:226
+msgid "Any provider"
+msgstr "Tout fournisseur"
+
+#: app/Http/ApiClient.php:1434
+msgid "Unknown 2FA provider"
+msgstr "Fournisseur inconnu de 2fa"
+
+#: app/Http/ApiClient.php:1428
+msgid "SMS"
+msgstr "SMS"
+
+#: app/Http/ApiClient.php:1427 react/build/843.0a657ede9282db0c924f.js:1
+msgid "Google Authenticator"
+msgstr "Google Authenticator"
+
+#: app/Http/ApiClient.php:1306
+msgid "Invalid 2FA response from SimplyBook.me"
+msgstr "Réponse 2FA invalide de SimplyBook."
+
+#: app/Http/ApiClient.php:1303
+msgid "Two factor authentication failed! Please try again later."
+msgstr "L'authentification à deux facteurs a échoué ! Veuillez réessayer plus tard."
+
+#: app/Http/ApiClient.php:1250
+msgid "Invalid response from SimplyBook.me"
+msgstr "Réponse non valide de SimplyBook."
+
+#: app/Http/ApiClient.php:1247
+msgid "Login failed! Please try again later."
+msgstr "La connexion a échoué ! Veuillez réessayer plus tard."
+
+#: app/Http/ApiClient.php:845
+msgid "This confirmation code is not valid."
+msgstr "Ce code de confirmation n'est pas valide."
+
+#: app/Http/ApiClient.php:843
+msgid "Unknown error encountered while confirming your email. Please try again."
+msgstr "Une erreur inconnue a été rencontrée lors de la confirmation de votre courriel. Veuillez réessayer."
+
+#: app/Http/ApiClient.php:839
+msgid "Email successfully confirmed."
+msgstr "Courriel confirmé avec succès."
+
+#: app/Http/ApiClient.php:831
+msgid "Something went wrong while confirming your email. Please try again."
+msgstr "Un problème s'est produit lors de la confirmation de votre courriel. Veuillez réessayer."
+
+#: app/Http/ApiClient.php:812
+msgid "Something went wrong, are you sure you started the company registration?"
+msgstr "Quelque chose n'a pas fonctionné, êtes-vous sûr d'avoir lancé l'enregistrement de la société ?"
+
+#: app/Http/ApiClient.php:733
+msgid "Unknown error encountered while registering your company. Please try again."
+msgstr "Une erreur inconnue a été rencontrée lors de l'enregistrement de votre entreprise. Veuillez réessayer."
+
+#: app/Http/ApiClient.php:725
+msgid "The company name is not allowed. Please change the company name."
+msgstr "Le nom de l'entreprise n'est pas autorisé. Veuillez modifier le nom de l'entreprise."
+
+#: app/Http/ApiClient.php:692
+msgid "Company successfully registered."
+msgstr "Entreprise enregistrée avec succès."
+
+#: app/Http/ApiClient.php:680
+msgid "Something went wrong while registering your company. Please try again."
+msgstr "Un problème est survenu lors de l'enregistrement de votre entreprise. Veuillez réessayer."
+
+#: app/Http/ApiClient.php:635
+msgid "Please fill in all company data."
+msgstr "Veuillez remplir toutes les données relatives à l'entreprise."
+
+#: app/Http/ApiClient.php:621
+msgid "Too many attempts to register company, please try again in a minute."
+msgstr "Trop de tentatives pour enregistrer l'entreprise, veuillez réessayer dans une minute."
+
+#: app/Http/ApiClient.php:615 app/Http/ApiClient.php:804
+msgid "You are not authorized to do this."
+msgstr "Vous n'êtes pas autorisé à le faire."
+
+#: app/Features/TaskManagement/Tasks/TrialExpiredTask.php:35
+msgid "Your Trial period has expired! Please consider all premium features!"
+msgstr "Votre période d'essai a expiré ! Veuillez prendre en compte toutes les fonctionnalités premium !"
+
+#: app/Features/TaskManagement/Tasks/PublishWidgetTask.php:55
+msgid "Show shortcodes"
+msgstr "Afficher les shortcodes"
+
+#: app/Features/TaskManagement/Tasks/PublishWidgetTask.php:45
+msgid "Publish the booking widget on the front-end of your site."
+msgstr "Publiez le widget de réservation sur le front-end de votre site."
+
+#: app/Features/TaskManagement/Tasks/PostOnSocialMediaTask.php:24
+msgid "Post your social media content and create ads"
+msgstr "Publier votre contenu sur les médias sociaux et créer des publicités"
+
+#: app/Features/TaskManagement/Tasks/MaximumBookingsTask.php:35
+msgid "You have reached the maximum number of bookings for your plan"
+msgstr "Vous avez atteint le nombre maximum de réservations pour votre plan"
+
+#: app/Features/TaskManagement/Tasks/MaxedOutProvidersTask.php:44
+#: app/Features/TaskManagement/Tasks/MaximumBookingsTask.php:45
+#: app/Features/TaskManagement/Tasks/TrialExpiredTask.php:45
+#: react/build/18.71889b6275b3b02f4923.js:1
+#: react/build/79.ecc46173c8f15fa3f6f7.js:1
+#: react/build/107.9e5fcfa18f21a6d6a348.js:1
+#: react/build/167.0b23e22e85a9d516a0cb.js:1
+#: react/build/249.aeb04e209c2751ed854a.js:1
+#: react/build/725.e3cb9dee839048e7127d.js:1
+#: react/build/809.c2814f678d31b21b959e.js:1
+#: react/build/939.d0b1cbc517b36fdc87a6.js:1
+msgid "Upgrade"
+msgstr "Mise à niveau"
+
+#: app/Features/TaskManagement/Tasks/MaxedOutProvidersTask.php:34
+msgid "You have reached the maximum number of Service Providers for your plan"
+msgstr "Vous avez atteint le nombre maximum de fournisseurs de services pour votre plan"
+
+#: app/Features/TaskManagement/Tasks/InstallAppTask.php:19
+msgid "Install the SimplyBook.me app for iOS or Android"
+msgstr "Installer l’application Simplybook.me pour iOS ou Android"
+
+#: app/Features/TaskManagement/Tasks/GoToSimplyBookSystemTask.php:19
+msgid "Discover the full functionality on SimplyBook.me"
+msgstr "Découvrez toutes les fonctionnalités sur simplybook.me"
+
+#: app/Features/TaskManagement/Tasks/GatherClientInfoTask.php:24
+msgid "Gather information from your clients upon booking"
+msgstr "Recueillir des informations auprès de vos clients lors de la réservation"
+
+#: app/Features/TaskManagement/Tasks/FailedAuthenticationTask.php:37
+msgid "General settings"
+msgstr "Paramètres généraux"
+
+#: app/Features/TaskManagement/Tasks/FailedAuthenticationTask.php:27
+msgid "We've lost connection to your SimplyBook.me account. Reconnect by logging out via the general settings."
+msgstr "Nous avons perdu la connexion avec votre compte SimplyBook. Reconnectez-vous en vous déconnectant via les paramètres généraux."
+
+#: app/Features/TaskManagement/Tasks/CustomizeDesignTask.php:29
+msgid "Design settings"
+msgstr "Paramètres de conception"
+
+#: app/Features/TaskManagement/Tasks/CustomizeDesignTask.php:19
+msgid "Customize your booking widget"
+msgstr "Personnalisez votre widget de réservation"
+
+#: app/Features/TaskManagement/Tasks/AddMandatoryProviderTask.php:39
+msgid "Add Provider"
+msgstr "Ajouter un fournisseur"
+
+#: app/Features/TaskManagement/Tasks/AddAllServicesTask.php:33
+msgid "Add Services"
+msgstr "Ajouter des services"
+
+#: app/Features/TaskManagement/Tasks/AddAllServicesTask.php:23
+msgid "Have you added all your Services?"
+msgstr "Avez-vous ajouté tous vos services ?"
+
+#: app/Features/TaskManagement/Tasks/AddAllProvidersTask.php:33
+msgid "Add Providers"
+msgstr "Ajouter des fournisseurs"
+
+#: app/Features/TaskManagement/Tasks/AddAllProvidersTask.php:23
+msgid "Have you added all Service Providers?"
+msgstr "Avez-vous ajouté tous les prestataires de services ?"
+
+#: app/Features/TaskManagement/Tasks/AcceptPaymentsTask.php:34
+#: app/Features/TaskManagement/Tasks/GatherClientInfoTask.php:34
+#: app/Features/TaskManagement/Tasks/InstallAppTask.php:29
+#: app/Features/TaskManagement/Tasks/PostOnSocialMediaTask.php:34
+msgid "More info"
+msgstr "Plus d'informations"
+
+#: app/Features/TaskManagement/Tasks/AcceptPaymentsTask.php:24
+msgid "Accept payments via SimplyBook.me"
+msgstr "Accepter les paiements via SimplyBook.me"
+
+#: app/Features/TaskManagement/Tasks/AbstractTask.php:228
+msgid "Special feature"
+msgstr "Dossier spécial"
+
+#: app/Features/TaskManagement/Tasks/AbstractTask.php:224
+msgid "Premium"
+msgstr "Prime"
+
+#: app/Features/Onboarding/OnboardingService.php:81
+msgid "Please enter a valid email address and accept the terms and conditions"
+msgstr "Veuillez saisir une adresse électronique valide et accepter les conditions générales"
+
+#: app/Features/Onboarding/OnboardingController.php:442
+msgid "An error occurred while trying to remove previous data."
+msgstr "Une erreur s'est produite lors de la suppression des données précédentes."
+
+#: app/Features/Onboarding/OnboardingController.php:439
+msgid "Successfully removed all previous data."
+msgstr "Suppression réussie de toutes les données antérieures."
+
+#: app/Features/Onboarding/OnboardingController.php:425
+msgid "An error occurred while finishing the onboarding process"
+msgstr "Une erreur s'est produite lors de la finalisation du processus d'onboarding"
+
+#: app/Features/Onboarding/OnboardingController.php:421
+msgid "Successfully finished onboarding!"
+msgstr "Onboarding terminé avec succès !"
+
+#: app/Features/Onboarding/OnboardingController.php:306
+msgid "Login successful."
+msgstr "Connexion réussie."
+
+#: app/Features/Onboarding/OnboardingController.php:299
+msgid "Unknown error occurred, please verify your credentials."
+msgstr "Une erreur inconnue s'est produite, veuillez vérifier vos informations d'identification."
+
+#: app/Features/Onboarding/OnboardingController.php:239
+msgid "Calendar page title should be available if you choose to generate this page."
+msgstr "Le titre de la page de calendrier doit être disponible si vous choisissez de générer cette page."
+
+#: app/Features/Onboarding/OnboardingController.php:214
+msgid "Successfully saved widget style settings"
+msgstr "Sauvegarde réussie des paramètres de style du widget"
+
+#: app/Features/Onboarding/OnboardingController.php:208
+msgid "Something went wrong while saving the widget style settings. Please try again."
+msgstr "Un problème s'est produit lors de l'enregistrement des paramètres de style du widget. Veuillez réessayer."
+
+#: app/Features/Onboarding/OnboardingController.php:167
+msgid "Please enter the confirmation code."
+msgstr "Veuillez saisir le code de confirmation."
+
+#: app/Features/Onboarding/OnboardingController.php:163
+msgid "Please verify you're not a robot."
+msgstr "Veuillez vérifier que vous n'êtes pas un robot."
+
+#: app/Features/Onboarding/OnboardingController.php:140
+#: app/Features/Onboarding/OnboardingController.php:282
+#: app/Features/Onboarding/OnboardingController.php:322
+msgid "Please fill in all fields."
+msgstr "Veuillez remplir tous les champs."
+
+#: app/Features/Notifications/Notices/PublishWidgetNotice.php:45
+msgid "It seems that you haven't published the booking widget on the front-end of your site. Please use the shortcode or Gutenberg Widget to create your booking page to accept bookings!"
+msgstr "Il semble que vous n'ayez pas publié le widget de réservation sur le front-end de votre site. Veuillez utiliser le shortcode ou le widget Gutenberg pour créer votre page de réservation afin d'accepter les réservations !"
+
+#: app/Features/Notifications/Notices/PublishWidgetNotice.php:37
+msgid "No booking widget detected!"
+msgstr "Aucun widget de réservation n'a été détecté !"
+
+#: app/Features/Notifications/Notices/MaxedOutServicesNotice.php:22
+msgid "Please upgrade your plan to configure more Services, or delete existing Services if you want to add more."
+msgstr "Veuillez mettre à niveau votre plan pour configurer davantage de services, ou supprimer les services existants si vous souhaitez en ajouter de nouveaux."
+
+#: app/Features/Notifications/Notices/MaxedOutServicesNotice.php:14
+msgid "Maximum number of Services reached"
+msgstr "Nombre maximum de services atteint"
+
+#: app/Features/Notifications/Notices/MaxedOutProvidersNotice.php:47
+#: app/Features/Notifications/Notices/MaxedOutServicesNotice.php:47
+msgid "Upgrade now"
+msgstr "Mettre à niveau maintenant"
+
+#: app/Features/Notifications/Notices/MaxedOutProvidersNotice.php:22
+msgid "Please upgrade your plan to configure more Service Providers, or delete existing Providers if you want to add more."
+msgstr "Veuillez mettre à niveau votre plan pour configurer davantage de fournisseurs de services, ou supprimer les fournisseurs existants si vous souhaitez en ajouter d'autres."
+
+#: app/Features/Notifications/Notices/MaxedOutProvidersNotice.php:14
+msgid "Maximum number of Providers reached"
+msgstr "Nombre maximum de prestataires atteint"
+
+#: app/Features/Notifications/Notices/FailedAuthenticationNotice.php:31
+msgid "We've lost connection to your SimplyBook.me account. Please log out and sign in again to reconnect."
+msgstr "Nous avons perdu la connexion avec votre compte SimplyBook. Veuillez vous déconnecter et vous reconnecter pour rétablir la connexion."
+
+#: app/Features/Notifications/Notices/FailedAuthenticationNotice.php:23
+msgid "Connection lost"
+msgstr "Connexion perdue"
+
+#: app/Features/Notifications/Notices/AddMandatoryServiceNotice.php:47
+#: app/Features/TaskManagement/Tasks/AddMandatoryServiceTask.php:39
+#: react/build/18.71889b6275b3b02f4923.js:1
+#: react/build/107.9e5fcfa18f21a6d6a348.js:1
+#: react/build/167.0b23e22e85a9d516a0cb.js:1
+#: react/build/249.aeb04e209c2751ed854a.js:1
+#: react/build/725.e3cb9dee839048e7127d.js:1
+#: react/build/809.c2814f678d31b21b959e.js:1
+#: react/build/939.d0b1cbc517b36fdc87a6.js:1
+msgid "Add Service"
+msgstr "Ajouter un service"
+
+#: app/Features/Notifications/Notices/AddMandatoryServiceNotice.php:22
+#: app/Features/TaskManagement/Tasks/AddMandatoryServiceTask.php:29
+msgid "Please configure at least one Service"
+msgstr "Veuillez configurer au moins un service"
+
+#: app/Features/Notifications/Notices/AddMandatoryServiceNotice.php:14
+msgid "No Services configured"
+msgstr "Aucun service configuré"
+
+#: app/Features/Notifications/Notices/AddMandatoryProviderNotice.php:47
+#: react/build/18.71889b6275b3b02f4923.js:1
+#: react/build/107.9e5fcfa18f21a6d6a348.js:1
+#: react/build/167.0b23e22e85a9d516a0cb.js:1
+#: react/build/249.aeb04e209c2751ed854a.js:1
+#: react/build/725.e3cb9dee839048e7127d.js:1
+#: react/build/809.c2814f678d31b21b959e.js:1
+#: react/build/939.d0b1cbc517b36fdc87a6.js:1
+msgid "Add Service Provider"
+msgstr "Ajouter un fournisseur de services"
+
+#: app/Features/Notifications/Notices/AddMandatoryProviderNotice.php:22
+#: app/Features/TaskManagement/Tasks/AddMandatoryProviderTask.php:29
+msgid "Please configure at least one Service Provider"
+msgstr "Veuillez configurer au moins un fournisseur de services"
+
+#: app/Features/Notifications/Notices/AddMandatoryProviderNotice.php:14
+msgid "No Providers configured"
+msgstr "Aucun fournisseur n'est configuré"
+
+#: app/Controllers/ScheduleController.php:19
+msgid "Once every day"
+msgstr "Une fois par jour"
+
+#. translators: %1$d is replaced by the amount of bookings, %2$ and %23$ are
+#. replaced with opening and closing a tag containing hyperlink
+#: app/Controllers/ReviewController.php:59
+msgid "Hi, SimplyBook.me has helped you reach %1$d bookings in the last 30 days. If you have a moment, please consider leaving a review on WordPress.org to spread the word. We greatly appreciate it! If you have any questions or feedback, leave us a %2$smessage%3$s."
+msgstr "Bonjour, SimplyBook.me vous a aidé à atteindre %1$d réservations dans les 30 derniers jours. Si vous avez un moment, merci de laisser un commentaire sur WordPress.org pour faire passer le message. Nous l'apprécions grandement ! Si vous avez des questions ou des commentaires, laissez-nous un %2$smessage%3$s."
+
+#: app/Controllers/DashboardController.php:103
+#: app/Controllers/DashboardController.php:104
+#: app/Features/TaskManagement/Tasks/GoToSimplyBookSystemTask.php:29
+msgid "SimplyBook.me"
+msgstr "SimplyBook.me"
+
+#: app/Controllers/AdminController.php:55
+msgid "Support"
+msgstr "Soutien"
+
+#. Author URI of the plugin
+#: simplybook.php
+msgid "https://really-simple-plugins.com"
+msgstr "https://really-simple-plugins.com"
+
+#. Author of the plugin
+#: simplybook.php
+msgid "Really Simple Plugins"
+msgstr "Really Simple Plugins"
+
+#. Description of the plugin
+#: simplybook.php
+msgid "Simply add a booking calendar to your site to schedule bookings, reservations, appointments and to collect payments."
+msgstr "Il suffit d'ajouter un calendrier de réservation à votre site pour planifier des réservations, des rendez-vous et encaisser des paiements."
+
+#. Plugin Name of the plugin
+#: simplybook.php
+msgid "SimplyBook.me - Booking and reservations calendar"
+msgstr "SimplyBook.me - Calendrier de réservation"
+
+#: assets/block/build/block.json
+msgctxt "block description"
+msgid "A widget for Simplybook.me"
+msgstr "Un widget pour Simplybook.me"
+
+#: assets/block/build/block.json
+msgctxt "block title"
+msgid "Simplybook Widget"
+msgstr "Widget Simplybook"
+
+#: app/Support/Widgets/ElementorWidget.php:51 assets/block/build/index.js:1
+#: assets/block/build/index.js:138
+msgid "SimplyBook.me Widget"
+msgstr "Widget SimplyBook.me"
+
+#: app/Controllers/AdminController.php:51
+#: react/build/79.ecc46173c8f15fa3f6f7.js:1
+#: react/build/107.9e5fcfa18f21a6d6a348.js:1
+msgid "Settings"
+msgstr "Paramètres"

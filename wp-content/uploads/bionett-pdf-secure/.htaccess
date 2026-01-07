@@ -1,0 +1,5 @@
+# Bloquer l'accès direct depuis le web
+<FilesMatch ".*">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>

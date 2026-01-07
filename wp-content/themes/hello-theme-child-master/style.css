@@ -1,0 +1,242 @@
+/*
+Theme Name: Hello Elementor Child
+Theme URI: https://github.com/elementor/hello-theme-child/
+Description: Hello Elementor Child est un thème enfant de Hello Elementor.
+Author: Elementor Team
+Template: hello-elementor
+Version: 2.1.0
+*/
+
+/* ===== DASHBOARD CLIENT ===== */
+.bionett-client-dashboard {
+    font-family: 'Segoe UI', sans-serif;
+    max-width: 1200px;
+    margin: 20px auto;
+    background:#fff;
+    border-radius:10px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+    padding:20px;
+}
+
+/* ===== ONGLETS ===== */
+.bionett-tab-menu {
+    display:flex;
+    list-style:none;
+    margin:0;
+    padding:0;
+    border-bottom:2px solid #e0e0e0;
+    position:relative;
+    overflow-x:auto;
+    -webkit-overflow-scrolling: touch;
+}
+.bionett-tab-link {
+    padding:12px 20px;
+    cursor:pointer;
+    white-space:nowrap;
+    transition:0.3s;
+    border-radius:5px 5px 0 0;
+    margin-right:5px;
+    background:#f7f7f7;
+}
+.bionett-tab-link.active { 
+    font-weight:bold; 
+    color:#fff; 
+    background:#0073aa; 
+}
+.bionett-tab-link:hover:not(.active) { background:#e0f0ff; }
+.bionett-tab-indicator {
+    position:absolute;
+    bottom:0;
+    height:3px;
+    background:#3da35d;
+    transition: all 0.3s ease;
+    width:0;
+    left:0;
+}
+.bionett-tab-content { 
+    display:none; 
+    padding:20px 0; 
+    animation:fadeIn 0.4s ease-in-out; 
+}
+.bionett-tab-content.active { display:block; }
+
+@keyframes fadeIn { from {opacity:0;} to {opacity:1;} }
+
+.bionett-tab-content table { 
+    width:100%; 
+    border-collapse:collapse; 
+    margin-top:10px; 
+    display:block; 
+    overflow-x:auto; 
+}
+.bionett-tab-content th, .bionett-tab-content td {
+    padding:10px; 
+    text-align:center; 
+    border-bottom:1px solid #eee; 
+}
+.bionett-tab-content tr:nth-child(even) { background:#f9f9f9; }
+.bionett-tab-content tr:hover { background:#f1faff; }
+
+/* ===== BOUTONS ===== */
+.bionett-btn, .bionett-btn-valider, .bionett-btn-annuler { 
+    padding:6px 12px; 
+    margin:2px; 
+    border:none; 
+    border-radius:5px; 
+    cursor:pointer; 
+    color:#fff; 
+    font-weight:600; 
+    transition:0.2s; 
+    text-decoration:none; 
+    display:inline-block; 
+}
+.bionett-btn { background:#0073aa; }
+.bionett-btn:hover { background:#005177; }
+.bionett-btn-valider { background:#28a745; }
+.bionett-btn-valider:hover { background:#1e7e34; }
+.bionett-btn-annuler { background:#dc3545; }
+.bionett-btn-annuler:hover { background:#a71d2a; }
+
+.info { font-size:0.9em; color:#555; }
+
+/* ===== CARTE FIDÉLITÉ ===== */
+.bionett-carte-fidelite {
+    text-align:center;
+    padding:20px;
+    border:1px solid #e0e0e0;
+    border-radius:10px;
+    background:#f7f7f7;
+    margin-bottom:20px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.bionett-carte-fidelite:hover {
+    transform: translateY(-3px);
+    box-shadow:0 6px 15px rgba(0,0,0,0.1);
+}
+.bionett-carte-fidelite img { 
+    margin-top:10px; 
+    width:150px; 
+    height:150px; 
+}
+
+/* ===== DEVIS / FACTURES / INTERVENTIONS ===== */
+.bionett-mes-devis,
+.bionett-mes-factures,
+.bionett-mes-interventions {
+    border:1px solid #ddd;
+    border-radius:10px;
+    padding:15px 20px;
+    margin-bottom:20px;
+    background-color:#fff;
+    box-shadow:0 2px 5px rgba(0,0,0,0.05);
+    transition:box-shadow 0.2s;
+}
+.bionett-mes-devis:hover,
+.bionett-mes-factures:hover,
+.bionett-mes-interventions:hover { 
+    box-shadow:0 4px 10px rgba(0,0,0,0.1); 
+}
+.bionett-mes-devis h3 { color:#2196F3; margin-bottom:12px; }
+.bionett-mes-factures h3 { color:#FF9800; margin-bottom:12px; }
+.bionett-mes-interventions h3 { color:#9C27B0; margin-bottom:12px; }
+
+.bionett-mes-devis ul,
+.bionett-mes-factures ul,
+.bionett-mes-interventions ul { list-style:none; padding-left:0; }
+.bionett-mes-devis li,
+.bionett-mes-factures li,
+.bionett-mes-interventions li { margin-bottom:8px; }
+
+/* BOUTON TÉLÉCHARGER PDF */
+.bionett-mes-devis a,
+.bionett-mes-factures a { 
+    text-decoration:none; 
+    color:#fff; 
+    display:inline-block; 
+    padding:6px 12px; 
+    margin-top:5px; 
+    background:#0073aa; 
+    border-radius:5px;
+    transition: all 0.3s; 
+}
+.bionett-mes-devis a:hover,
+.bionett-mes-factures a:hover { 
+    background:#005177; 
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+    transform: translateY(-2px);
+}
+
+/* ===== CALENDAR INTERVENTIONS ===== */
+#bionett-calendar-container {
+    max-width: 1000px;
+    margin: 20px auto;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    padding: 15px;
+}
+.fc .fc-toolbar-title { font-size: 1.4em; font-weight: 600; color: #333; }
+.fc .fc-button {
+    background: #0073aa;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 12px;
+    transition: all 0.2s;
+}
+.fc .fc-button:hover { background: #005177; transform: translateY(-1px); box-shadow: 0 3px 8px rgba(0,0,0,0.1); }
+.fc .fc-daygrid-event { border-radius: 6px; padding: 3px 6px; font-size: 0.85rem; cursor: default; color: #fff; }
+.fc-event-libree { background-color: #5cb85c !important; } /* vert */
+.fc-event-bloquee { background-color: #d9534f !important; } /* rouge */
+.fc-event-caldav { background-color: #f0ad4e !important; }  /* orange admin CalDAV */
+
+.bionett-add-intervention-form {
+    max-width: 600px;
+    margin: 20px auto;
+    background: #f7f7f7;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+.bionett-add-intervention-form label { display: block; margin-top: 10px; font-weight: 600; }
+.bionett-add-intervention-form input,
+.bionett-add-intervention-form select,
+.bionett-add-intervention-form button {
+    width: 100%;
+    padding: 8px 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+.bionett-add-intervention-form button {
+    background: #0073aa;
+    color: #fff;
+    font-weight: 600;
+    border: none;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+.bionett-add-intervention-form button:hover {
+    background: #005177;
+    transform: translateY(-1px);
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:768px){
+  .bionett-tab-menu { flex-wrap:wrap; }
+  .bionett-tab-link { flex:1 1 48%; margin-bottom:5px; text-align:center; }
+  .bionett-tab-content { padding:10px 0; }
+  .bionett-mes-devis,
+  .bionett-mes-factures,
+  .bionett-mes-interventions { padding:12px; }
+  #bionett-calendar-container { padding: 10px; }
+  .bionett-add-intervention-form { padding: 10px; }
+}
+@media(max-width:480px){
+  .bionett-tab-link { font-size:0.85rem; padding:8px; }
+  .bionett-tab-content { font-size:0.85rem; padding:8px; }
+  .bionett-carte-fidelite img { width:120px; height:120px; }
+}

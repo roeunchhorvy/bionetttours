@@ -1,0 +1,6 @@
+<?php
+function hello_child_enqueue_styles() {
+    wp_enqueue_style('hello-parent-style', get_template_directory_uri() . '/style.css');
+    wp_enqueue_style('hello-child-style', get_stylesheet_directory_uri() . '/style.css', array('hello-parent-style'));
+}
+add_action('wp_enqueue_scripts', 'hello_child_enqueue_styles');

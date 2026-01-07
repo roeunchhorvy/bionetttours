@@ -1,0 +1,6 @@
+/*
+ Theme Name: Hello Child
+ Template: hello-elementor
+*/
+
+@import url("../hello-elementor/style.css");

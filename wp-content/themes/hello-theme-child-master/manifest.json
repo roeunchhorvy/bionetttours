@@ -1,0 +1,25 @@
+{
+  "name": "Bionett TOURS",
+  "short_name": "Bionett",
+  "description": "Application PWA de Bionett TOURS™ – gestion des devis, planning et fidélité.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0073aa",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/wp-content/uploads/2025/07/logo_Bionett_TOURS-removebg-preview.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/wp-content/uploads/2025/07/logo_Bionett_TOURS-removebg-preview.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
+
+
